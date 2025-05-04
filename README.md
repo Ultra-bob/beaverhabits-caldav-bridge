@@ -22,7 +22,8 @@ services:
       - "8004:8000"
     environment:
       # FILL THESE IN
-      BEAVERHABITS_URL: ""
+      TIMEZONE: EST
+      BEAVERHABITS_URL: "" # no path, just the base URL
       BEAVERHABITS_USERNAME: "" # yes i know this is bad
       BEAVERHABITS_PASSWORD: "" # however, i don't care
     restart: unless-stopped
